@@ -1,3 +1,4 @@
+"""Write the honest restart popup line."""
 from pathlib import Path
 
 LINE = "Restart required: your update is ready, your unsaved work is a hostage, and 'Later' just reschedules this ambush for your presentation."
